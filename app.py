@@ -1,4 +1,4 @@
-FULL_NAME = "Люлько Станіслав Сергійович"
+FULL_NAME = "Люлько Саша Сергійович"
 
 
 def progression_sum(n):
